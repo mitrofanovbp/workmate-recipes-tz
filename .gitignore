@@ -1,0 +1,48 @@
+# === Android / Gradle ===
+.gradle/
+build/
+**/build/
+.cxx/
+.externalNativeBuild/
+
+# Local configuration (SDK paths и т.п.)
+local.properties
+
+# Gradle logs
+*.log
+
+# === IntelliJ / Android Studio ===
+.idea/*
+*.iml
+# оставляем только кодстайл (полезно для единого форматирования)
+!.idea/codeStyles
+
+# === OS specific ===
+.DS_Store
+Thumbs.db
+
+# === Android Captures ===
+captures/
+
+# === Signing files (важно, чтобы не утекли ключи) ===
+*.jks
+*.keystore
+*.keystore.properties
+key.properties
+
+# === Kotlin/Java ===
+*.class
+
+# === Packaging ===
+*.apk
+*.ap_
+*.aab
+
+# === Proguard / R8 ===
+proguard/
+
+# === NDK ===
+obj/
+
+# === Misc ===
+*.hprof
