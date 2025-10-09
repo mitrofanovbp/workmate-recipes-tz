@@ -1,45 +1,53 @@
-# Workmate Recipes TЗ
+# Workmate Recipes App
 
-Тестовое приложение на Kotlin + Jetpack Compose.
-
-## Стек
-
-- Jetpack Compose (Material3), Navigation-Compose
-- Hilt (DI)
-- Retrofit + OkHttp (с логгером)
-- Room (локальный кэш)
-- Paging3 (список рецептов)
-- Coil (загрузка картинок)
-
-## Функциональность
-
-- Главный экран со списком рецептов (карточки: картинка, название, описание)
-- Поиск по рецептам (офлайн, из локальной БД)
-- Фильтрация по категориям
-- Экран деталей рецепта
-- Обработка состояний: загрузка, пусто, ошибка
-- Offline-first: поиск и детали работают без интернета, из Room
-- Ошибки API (например `HTTP 402` при исчерпании лимита ключа) отображаются в UI, но приложение
-  остаётся рабочим
-
-## Как запустить
-
-1. Получите API-ключ Spoonacular: https://spoonacular.com/food-api
-2. В корне проекта откройте файл `gradle.properties`
-3. Добавьте строку:
-
-```
-
-SPOONACULAR_API_KEY=ВАШ_КЛЮЧ
-
-```
-
-4. В Android Studio выполните **Sync Project with Gradle Files**
-5. Запустите приложение (**Run -> app**) на эмуляторе или устройстве
+Technical assignment project built with **Kotlin** and **Jetpack Compose**.  
+Implements a modern Android architecture with clean MVVM structure, offline caching, and REST API integration.  
+Developed as part of a recruitment test task.
 
 ---
 
-## Автор: Богдан Митрофанов
-GitHub: https://github.com/mitrofanovbp
+## Tech Stack
+
+- **Jetpack Compose (Material 3)**, **Navigation Compose**  
+- **Hilt** (Dependency Injection)  
+- **Retrofit + OkHttp** (with logging interceptor)  
+- **Room** (local database cache)  
+- **Paging 3** (recipes list pagination)  
+- **Coil** (image loading)
 
 ---
+
+## Features
+
+- Home screen with recipe list (image, title, description)  
+- Recipe search (offline, from local database)  
+- Category filtering  
+- Recipe details screen  
+- UI state handling: loading, empty, error  
+- Offline-first architecture (search and details available without internet)  
+- Graceful API error handling (e.g., `HTTP 402` when API key limit is reached)
+
+---
+
+## Setup & Run
+
+1. Get an API key from [Spoonacular](https://spoonacular.com/food-api).  
+2. Open the project root and edit `gradle.properties`.  
+3. Add the following line:
+   ```bash
+   SPOONACULAR_API_KEY=YOUR_KEY_HERE
+````
+
+4. In Android Studio, run **Sync Project with Gradle Files**.
+5. Start the app (**Run → app**) on an emulator or a physical device.
+
+---
+
+## Author
+
+**Bogdan Mitrofanov**
+GitHub: [https://github.com/mitrofanovbp](https://github.com/mitrofanovbp)
+
+```
+Хочешь, я добавлю туда блок с красивыми **shields.io бейджами** (Kotlin, Jetpack Compose, MVVM, Retrofit, Room) — чтобы README выглядел как у продакшн-разработчиков из GitHub Showcase?
+```
