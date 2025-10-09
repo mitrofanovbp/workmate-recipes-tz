@@ -36,10 +36,10 @@ Developed as part of a recruitment test task.
 3. Add the following line:
    ```bash
    SPOONACULAR_API_KEY=YOUR_KEY_HERE
-```
+   ```
 4. In Android Studio, run **Sync Project with Gradle Files**.
 5. Start the app (**Run → app**) on an emulator or a physical device.
-
+   
 ---
 
 ## Author
